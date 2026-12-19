@@ -56,7 +56,7 @@ A free, opensource 'handle' username for TikTok
 
 🇪🇺[`eu`](https://tikatprotocool.github.io/server/eu) (✅Up)
 
-🌐[`us`](https://tikatprotocool.github.io/server/www) (✅Up)
+🌐[`www`](https://tikatprotocool.github.io/server/www) (✅Up)
 
 ----
 
